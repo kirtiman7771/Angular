@@ -1,0 +1,50 @@
+<h1>Angular Style Options and Rules</h1>
+
+<h2>Style Options</h2>
+<ul>
+  <li>
+    <strong>Inline Styles:</strong> Directly on the HTML element using the
+    <span class="code">style</span> attribute. Useful for dynamic,
+    single-property styling.
+  </li>
+  <li>
+    <strong>Internal Stylesheets:</strong> CSS rules defined within the
+    component's <span class="code">&#64;Component</span> decorator using the
+    <span class="code">styles</span> property. Styles are scoped to the
+    component.
+  </li>
+  <li>
+    <strong>External Stylesheets:</strong> Link to a separate
+    <span class="code">.css</span> file using the
+    <span class="code">styleUrls</span> property. Preferred for code
+    organization and reusability.
+  </li>
+</ul>
+
+<h2>Key Rules</h2>
+<ul>
+  <li>
+    <strong>View Encapsulation:</strong> Angular's default behavior that scopes
+    styles to the component. Prevents style conflicts.
+    <ul>
+      <li>
+        <strong>Emulated (default):</strong> Adds unique attributes to elements
+        to achieve scoping.
+      </li>
+      <li><strong>None:</strong> Styles become global. Use with caution.</li>
+    </ul>
+  </li>
+  <li>
+    <strong>:host:</strong> A pseudo-class to style the component's host element
+    (its root tag).
+  </li>
+  <li>
+    <strong>:host-context():</strong> Styles the component based on an ancestor
+    element's class or selector.
+  </li>
+  <li>
+    <strong>Global Styles:</strong> Styles in
+    <span class="code">styles.css</span> (or equivalent) affect the entire
+    application. Use for shared, application-wide styles.
+  </li>
+</ul>

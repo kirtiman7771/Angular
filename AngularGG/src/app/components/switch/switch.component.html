@@ -1,0 +1,27 @@
+<p>switch works!</p>
+
+<button (click)="handleColor('red')">Red</button>
+<button (click)="handleColor('green')">Green</button>
+<button (click)="handleColor('blue')">Blue</button>
+<button (click)="handleColor('yellow')">Yellow</button>
+<button (click)="handleColor('gold')" >Gold</button>
+
+<input type="text" placeholder="enter color" (input)="changeColor($event)">
+
+@switch (color) {
+    @case ('red') {
+        <h1 style="background-color: red;">Red Color</h1>
+    }
+    @case ('green') {
+        <h1 style="background-color: green;">Green Color</h1>
+    }
+    @case ('blue') {
+        <h1 style="background-color: blue;">Blue Color</h1>
+    }
+    @case ('yellow') {
+        <h1 style="background-color: yellow;">Yellow color</h1>
+    }
+    @default {
+        <h1 style="background-color: black; color: white;">No color match</h1>
+    }
+}

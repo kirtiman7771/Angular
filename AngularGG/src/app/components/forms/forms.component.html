@@ -1,0 +1,88 @@
+<!-- reactive forms -->
+<!-- <h1>Basics of React forms</h1>
+<form action="" method="post">
+  <input type="text" placeholder="enter name" [formControl]="name"/>
+  <br>
+  <br>
+  <input type="text" placeholder="enter password" [formControl]="password"/>
+  <br>
+  <br>
+  <button type="button" (click)="displayValue()">button</button>
+  <button type="button" (click)="setValues()">set button</button>
+  <h3>{{name.value}}</h3>
+  <h3>{{password.value}}</h3>
+</form> -->
+
+<!-- Form grouping in reactive forms -->
+<!-- <h1>Form grouping in reactive forms</h1>
+ <form [formGroup]="profileForm" (ngSubmit)="OnSubmit()">
+    <input type="text" placeholder="enter Name" formControlName="name">
+    <br><br>
+    <input type="text" placeholder="enter password" formControlName="password">
+    <br><br>
+    <input type="text" placeholder="enter email" formControlName="email">
+    <br><br>
+    <button>Submit</button>
+    <button type="button" (click)="SetValues()">Set Value</button>
+ </form> -->
+
+<!--Validators in reactive forms-->
+<!-- <h1>Form grouping in reactive forms</h1>
+ <form [formGroup]="profileForm" (ngSubmit)="SubmitData()">
+    <input type="text" placeholder="enter Name" formControlName="name">
+    <span *ngIf="name?.hasError('required')">Name is required</span>
+    <span style="color: red;" *ngIf="name?.invalid && (name?.dirty || name?.touched)">provide username</span>
+    <br><br>
+    <input type="text" placeholder="enter password" formControlName="password">
+    <span *ngIf="password?.hasError('required')">password is required</span>
+    <span style="color: red;" *ngIf="password?.invalid && (password?.dirty || password?.touched)">provide password</span>
+    <br><br>
+    <input type="text" placeholder="enter email" formControlName="email">
+    <span *ngIf="email?.hasError('required')">email is required</span>
+    <span style="color: red;" *ngIf="email?.invalid && (email?.dirty || email?.touched)">provide email</span>
+    <br><br>
+    <button>Submit</button>
+ </form> -->
+
+<!-- template-driven forms -ngModal is added to get the values -->
+<!-- <form #userForm="ngForm" (ngSubmit)="addDetails(userForm.value)">
+  <input type="text" placeholder="enter name" name="name" ngModal />
+  <br /><br />
+  <input type="password" placeholder="enter password" name="password" ngModal />
+  <br /><br />
+  <select name="gender" ngModal>
+    <option value="">Select gender</option>
+    <option value="male">Male</option>
+    <option value="female">Female</option>
+  </select>
+  <br />
+  <input type="range" min="0" max="20" name="range" ngModal />
+  <button>Add user</button>
+</form>
+<h3>{{ userDetails?.name }}</h3>
+<h3>{{ userDetails?.password }}</h3>
+<h3>{{ userDetails?.gender }}</h3>
+<h3>{{ userDetails?.range }}</h3> -->
+
+<!--validations in template driven forms-->
+<!-- <form #userForm="ngForm" (ngSubmit)="addDetails(userForm.value)">
+  <input #name="ngModel" type="text" required placeholder="enter name" name="name" ngModel />
+  <span style="color: red;" *ngIf="name.invalid && name.touched">Name is required</span>
+  <br /><br />
+  <input #password="ngModel" type="password" pattern="[a-zA-Z0-9\s]+" required minlength="5" maxlength="10" placeholder="enter password" name="password" ngModel />
+  <span style="color: red;" *ngIf="password.invalid && password.touched">Password is required</span>
+  <br /><br />
+  <select #gender="ngModel" name="gender" ngModel>
+    <option value="">Select gender</option>
+    <option value="male">Male</option>
+    <option value="female">Female</option>
+  </select>
+  <span style="color: red;" *ngIf="gender.invalid && gender.touched">gender is required</span>
+  <br />
+  <input type="range" min="0" max="20" name="range" ngModel />
+  <button [disabled]="userForm.invalid">Add user</button>
+</form>
+<h3>{{ userDetails?.name }}</h3>
+<h3>{{ userDetails?.password }}</h3>
+<h3>{{ userDetails?.gender }}</h3>
+<h3>{{ userDetails?.range }}</h3> -->

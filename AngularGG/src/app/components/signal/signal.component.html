@@ -1,0 +1,50 @@
+<h1>{{x}}</h1>
+
+<!--signal is accessed in html by Signal_name()-->
+<h1>{{count()}}</h1>
+<!--we can update the value in html itself-->
+<!--to update count value-->
+<button (click)="count.set(100)">Increase Value</button>
+
+<hr>
+
+<h1>{{count2()}}</h1>
+
+<button (click)="updateValue()">Update Value</button>
+
+<hr>
+
+<button (click)="updateCount3('dec')">Decrement</button>
+<h1>{{count3()}}</h1>
+<button (click)="updateCount3('inc')">Increment</button>
+
+<hr>
+
+<button (click)="count4.set(count4()-1)">Decrement</button>
+<h1>{{count4()}}</h1>
+<button (click)="count4.set(count4()+1)">Increment</button>
+
+<hr><hr>
+<!--Data types with signals-->
+
+<h2>{{data()}}</h2>
+
+<button (click)="updateSignal()">Click to update calue num to str</button>
+
+<hr>
+<!--computed signal is read only-->
+<h1>{{countVal()}}</h1>
+<hr>
+
+<!--updating values of signal using update-->
+<h1>{{data2()}}</h1>
+<button (click)="updatedata2()">Update value using update method </button>
+
+<hr><hr>
+<!--Computed Signals-->
+<button (click)="showValue()">not computed method</button>
+
+<hr>
+
+<button (click)="showComputedValue()">Update x signal and value recomputes</button><br>
+<button (click)="updateX()">Updates X value</button>

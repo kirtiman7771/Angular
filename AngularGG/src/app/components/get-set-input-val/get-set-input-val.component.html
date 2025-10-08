@@ -1,0 +1,26 @@
+<h1>Get and Set input values</h1>
+
+<!--get the data-->
+<h2>User name is : {{name}}</h2>
+<input type="text" placeholder="Enter user name" (input)="getName($event)">
+<br>
+<br>
+<button >Get value</button>
+
+<!--get the data by button click-->
+<h2>User name is : {{displayName}}</h2>
+
+<input type="text" placeholder="Enter user name" value="{{name}}" (input)="getName($event)">
+<br>
+<br>
+<button (click)="showName()">Get value</button>
+<br>
+
+<!--set the data-->
+<button (click)="setName()">Set value</button>
+
+<hr>
+<h2>the email is : {{email}}</h2>
+<input type="text" value="{{email}}" placeholder="Enter user email" #emailField>
+<button (click)="getEmail(emailField.value)">Get email</button>
+<button (click)="setEmail()">Set Email</button>

@@ -1,0 +1,9 @@
+<h1 
+[style.backgroundColor]="bgColor"
+[style.fontSize]="fontSize"
+[style.fontSize.px]="fontSize"
+>Dynamic Style</h1>
+
+<h1 [style.fontSize]="zoom ? headingSizeBig:headingSizeSmall">Heading</h1>
+
+<button (click)="updateHeadingSize()">change size</button>

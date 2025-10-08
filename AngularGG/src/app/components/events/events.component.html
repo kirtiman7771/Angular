@@ -1,0 +1,20 @@
+<h1>Events in angular</h1>
+
+<!--Getting action output on console like which event called   Section-1-->
+
+<button class="btn" name="login" (click)="handleevent($event)">Click Event</button>
+
+<br>
+<br>
+
+<!--For textarea the MouseEvent not works use Event- if u din't know any(it's bad practice)  Section-2-->
+
+<div
+    (mouseenter)="handleevent($event)"
+    style="background-color: green; width: 100px; height: 100px;" >
+</div>
+
+<br>
+<br>
+
+<input type="text" name="user" (input)="handleevent2($event)">

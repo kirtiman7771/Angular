@@ -1,0 +1,59 @@
+<p>if-else works!</p>
+
+<!-- @if(display){
+    <div style="background-color: aqua; width: 200px; height: 200px;">
+
+    </div>
+} -->
+
+<!-- @if(x==10){
+    <div style="background-color: aqua; width: 200px; height: 200px;">
+        
+    </div>
+} -->
+
+<!-- <button (click)="hide()">Click to hide</button>
+<button (click)="show()">Click to view</button>
+<button (click)="toggle()">Click to toggle</button>
+@if(display){
+    <div style="background-color: aqua; width: 200px; height: 200px;">
+        
+    </div>
+} -->
+
+<hr>
+
+<!-- <button (click)="toggleTwoDiv()">Toggle two divs</button>
+@if(toggleDiv){
+    <div style="background-color: burlywood; width: 200px; height: 200px;">
+
+    </div>
+}
+
+@else{
+    <div style="background-color: rgb(190, 41, 41); width: 200px; height: 200px;">
+
+    </div>
+} -->
+
+<!--lecture 18-->
+<!--else if  | control flow-->
+
+<button (click)="handlecolor(1)">Red</button>
+<button (click)="handlecolor(2)">Blue</button>
+<button (click)="handlecolor(3)">Yellow</button>
+<button (click)="handlecolor(5)">Orange</button>
+<input type="text" (input)="handleInput($event)" placeholder="enter color number">
+
+@if (color==1){
+    <div style="background-color: red;width: 100px; height: 100px;"></div>
+}
+@else if (color==2) {
+    <div style="background-color: blue;width: 100px; height: 100px;"></div>
+}
+@else if (color==3) {
+    <div style="background-color: yellow;width: 100px; height: 100px;"></div>
+}
+@else {
+    <div style="background-color: orange;width: 100px; height: 100px;"></div>
+}

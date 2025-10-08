@@ -1,0 +1,78 @@
+<!-- <h1>Pass data to child component</h1>
+<app-user [user]="selectedUser.value"></app-user>
+
+<select #selectedUser (change)="onUserChange('#selectedUser.value')">
+    <option value="Kirtiman">Kirtiman</option>
+    <option value="Singh">Singh</option>
+    <option value="Lakshman">Lakshman</option>
+    <option value="Sanskriti">Sanskriti</option>
+</select> -->
+
+
+<!-- <h1>Reuse Component</h1>
+@for (user of users; track user) {
+  <div>
+    <app-user [user]="user"></app-user>
+  </div>
+} -->
+
+
+<!-- <h1>data from child to parent component</h1>
+<app-user (getUsers)="handleUsers($event)"></app-user>
+
+@for (user of users; track user) {
+  <h1>{{user}}</h1>
+} -->
+
+<!--default pipes-->
+<!-- <h2>{{title}}</h2>
+<h2>{{title | uppercase}}</h2>
+<h2>{{title | lowercase}}</h2>
+<h2>{{title | titlecase}}</h2>
+
+<h2>{{date}}</h2>
+<h2>{{date | date}}</h2>
+<h2>{{date | date:'fullDate'}}</h2>
+<h2>{{date | date:'hh:mm:ss'}}</h2>
+
+<h2>{{amount}}</h2>
+<h2>{{amount | currency}}</h2>
+<h2>{{amount | currency:'EUR'}}</h2>
+<h2>{{amount | currency:'INR'}}</h2>
+
+<h2>{{date | date:'fullDate' | uppercase}}</h2> -->
+
+<!--custom pipes-->
+<!-- <h2>{{amount | currencyConvertor}}</h2>
+<h2>{{100 | currencyConvertor:12}}</h2> -->
+
+
+<!--services-->
+<!-- <button (click)="getProductData()">Load Products Data</button> -->
+
+<!-- @for(item of productData; track item){
+  <h1>{{item.name}}, {{item.price}}</h1>
+
+} -->
+
+<!--API-->
+<!--get-->
+<!-- @for (product of productlist; track product.id) {
+  <ul>
+    <li>{{product.id}}</li>
+    <li>{{product.title}}</li>
+    <li>{{product.price}}</li>
+    <li>{{product.tags}}</li>
+    <li>{{product.rating}}</li>
+  </ul>
+} -->
+<!--post-->
+<form #userForm="ngForm" (ngSubmit)="addUser(userForm.value)">
+  <input type="text" placeholder="enter name" name="name" ngModel>
+  <br><br>
+  <input type="text" placeholder="enter email" name="email" ngModel>
+  <br><br>
+  <input type="text" placeholder="enter age" name="age" ngModel>
+  <br><br>
+  <button>Add user</button>
+</form>

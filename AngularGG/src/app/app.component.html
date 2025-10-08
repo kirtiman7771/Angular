@@ -1,0 +1,94 @@
+<!-- <app-landing-page></app-landing-page> -->
+
+<div class="landing-page-container">
+  <h1>Angular !</h1>
+  <p>Select a topic to view its component:</p>
+
+  <ul class="topic-list">
+    <li>
+      <span>Counter</span>
+      <button routerLink="counter">Open Component</button>
+    </li>
+    <li>
+      <span>Events</span>
+      <button routerLink="events">Open Component</button>
+    </li>
+    <li>
+      <span>Get and Set Input Values</span>
+      <button routerLink="get-set-input-val">Open Component</button>
+    </li>
+    <li>
+      <span>Style option and Rules</span>
+      <button routerLink="style-opt-rules">Open Component</button>
+    </li>
+    <li>
+      <span>If else</span>
+      <button routerLink="if-else">Open Component</button>
+    </li>
+    <li>
+      <span>Switch</span>
+      <button routerLink="switch">Open Component</button>
+    </li>
+    <li>
+      <span>For Loop</span>
+      <button routerLink="forloop">Open Component</button>
+    </li>
+    <li>
+      <span>Signal</span>
+      <button routerLink="signal">Open Component</button>
+    </li>
+    <li>
+      <span>Effect</span>
+      <button routerLink="effect">Open Component</button>
+    </li>
+    <li>
+      <span>For loop Contexual</span>
+      <button routerLink="forloop-contexual">Open Component</button>
+    </li>
+    <li>
+      <span>Two way Binding</span>
+      <button routerLink="twoWayBinding">Open Component</button>
+    </li>
+    <li>
+      <span>Todo List</span>
+      <button routerLink="todoList">Open Component</button>
+    </li>
+    <li>
+      <span>Dynamic Styling</span>
+      <button routerLink="dynamicStyling">Open Component</button>
+    </li>
+    <li>
+      <span>*ngFor Directive</span>
+      <button routerLink="ngFor">Open Component</button>
+    </li>
+    <li>
+      <span>*ngIf Directive</span>
+      <button routerLink="ngIf">Open Component</button>
+    </li>
+    <li>
+      <span>*ngSwitch Directive</span>
+      <button routerLink="ngSwitch">Open Component</button>
+    </li>
+    <li>
+      <span>Pass data between pages in angular</span>
+      <!-- <button routerLink="passDataBetweenPages"{name}>Open Component</button> -->
+      <button [routerLink]="['parent', { name: 'kirtiman' }]">
+        Open Component
+      </button>
+    </li>
+    <li>
+      <span>child</span>
+      <button routerLink="child">Open Component</button>
+    </li>
+    <li>
+      <span>Dynamic routing</span>
+      <button routerLink="user/:id/:name">Open Component</button>
+    </li>
+    <li>
+      <span>Forms</span>
+      <button routerLink="forms">Open Component</button>
+    </li>
+  </ul>
+</div>
+
+<router-outlet></router-outlet>

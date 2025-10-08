@@ -1,0 +1,22 @@
+<h1>For loop fo the Angular 19</h1>
+
+<!-- by this we can acces the value by giving the indexes -->
+<h2>{{ users[0] }}</h2>
+<h2>{{ users[1] }}</h2>
+<h2>{{ users[2] }}</h2>
+
+<!-- to write all values we use to write for loop  -->
+@for (user of users; track user) {
+<h2>{{ user }}</h2>
+}
+<hr />
+
+@for (student of students; track student.name; let id = $index) {
+<h2>
+    <span>{{id}}</span>
+  <span>{{ student.name }}</span>
+  <span>{{ student.age }}</span>
+  <span>{{ student.email }}</span>
+  <button (click)="getName(student.name)">Get Name</button>
+</h2>
+}

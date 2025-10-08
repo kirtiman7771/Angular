@@ -1,0 +1,13 @@
+<!--we can do two way binding by 2 ways
+1.ngModel
+2.By making event and function -->
+
+<!--ngMOdel-->
+<input [(ngModel)]="name" type="text" placeholder="eneter name">
+
+<h1>{{name}}</h1>
+
+<!--By making function and using event-->
+<input (input)="changeName($event)" type="text" placeholder="eneter name">
+
+<h1>{{data}}</h1>
